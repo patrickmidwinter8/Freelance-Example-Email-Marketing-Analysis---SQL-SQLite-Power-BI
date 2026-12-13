@@ -322,22 +322,105 @@ A Microsoft Power BI report is included in this repository:
 
 The `.pbix` file contains the interactive report pages and visualisations described in this README.
 
-### 13. Travel Business X – SQLite Database
 
-This SQLite database contains the original dataset used to support my Travel Business X Email Marketing and Customer Analytics project.
+## 13. Travel Business X – SQLite Database and Data Files
 
-The database was created and managed using DB Browser for SQLite and consists of three relational tables:
+This project uses a relational SQLite database created using DB Browser for SQLite. The database contains three main tables: **Campaigns**, **Customers** and **Email Events**.
 
-- **Campaigns:** Contains email campaign information, including campaign names, types, objectives and start dates.
-- **Customers:** Contains customer information, including customer segments, age groups, countries and preferred travel destinations.
-- **Email Events:** Records email marketing activity, including emails sent, deliveries, opens, clicks, conversions, unsubscribes and booking values.
+These tables provide the data used to explore customer behaviour, email campaign performance, audience engagement, conversions and booking revenue.
 
-The database was used as the foundation for my SQL analysis, allowing me to explore relationships between customer behaviour, email campaign performance, bookings and revenue.
+The database and supporting files are available below. Each file serves a different purpose and can be downloaded or viewed using the appropriate software.
 
-SQL queries were used to extract, combine and analyse the data before the findings were developed into interactive dashboards using Microsoft Power BI.
+### 13.1 Complete SQLite Database (.db)
 
-**Privacy Notice:** Travel Business X is a pseudonym used to protect the identity of the original business. This project uses a constructed, illustrative dataset. All customer records and business performance figures are simulated and do not represent actual commercial results.
+**[Download Travel Business X Database (.db)](https://github.com/patrickmidwinter8/Freelance-Example-Email-Marketing-Analysis---SQL-SQLite-Power-BI/blob/main/Travel%20Business%20X%20Database.db)**
 
-**File:** [`Travel Business X Database.db`](./Travel%20Business%20X%20Database.db)
+- **File format:** SQLite database (.db).
+- **How to access:** Download the file to your computer, open DB Browser for SQLite, select **File → Open Database**, and choose the downloaded `.db` file.
+- **Contents:** The complete relational database containing the Campaigns, Customers and Email Events tables.
+- **Purpose:** Allows users to explore the original database, inspect table structures and records, and run SQL queries.
 
-**Tools:** SQLite | DB Browser for SQLite | SQL | Microsoft Power BI
+**Important:** GitHub does not display SQLite database contents directly in the browser. The `.db` file must be downloaded and opened using DB Browser for SQLite or another compatible SQLite application.
+
+### 13.2 SQL Database Export (.db.sql)
+
+**[View or download Travel Business X Database SQL Export](https://github.com/patrickmidwinter8/Freelance-Example-Email-Marketing-Analysis---SQL-SQLite-Power-BI/blob/main/Travel%20Business%20X%20Database.db.sql)**
+
+- **File format:** SQL script (.db.sql).
+- **How to access:** Open the link to view the SQL script on GitHub, or download it and open it in a text editor or compatible SQL application.
+- **Contents:** SQL statements exported from the database, which can include table creation and data insertion statements.
+- **Purpose:** Provides a readable record of the SQL used to define and populate the database. The script can also be used to recreate the database in a compatible SQLite environment.
+
+**Note:** This is a SQL script, not the original database file.
+
+### 13.3 DB Browser for SQLite Project File (.sqbpro)
+
+**[Download Travel Business X Database Project File (.sqbpro)](https://github.com/patrickmidwinter8/Freelance-Example-Email-Marketing-Analysis---SQL-SQLite-Power-BI/blob/main/Travel%20Business%20X%20Database.sqbpro)**
+
+- **File format:** DB Browser for SQLite project file (.sqbpro).
+- **How to access:** Download the file and open it using DB Browser for SQLite.
+- **Contents:** Saved project information and settings associated with the DB Browser for SQLite project.
+- **Purpose:** Provides an additional project file for revisiting the database work in DB Browser for SQLite.
+
+**Note:** This file is not a replacement for the `.db` database. Keep the original database file available as well.
+
+### 13.4 Individual CSV Data Files
+
+The three database tables are also provided as separate CSV files. This makes the individual datasets easier to view, share and import into tools such as Microsoft Excel and Power BI.
+
+#### 13.4.1 Campaigns.csv
+
+**[View or download campaigns.csv](https://github.com/patrickmidwinter8/Freelance-Example-Email-Marketing-Analysis---SQL-SQLite-Power-BI/blob/main/campaigns.csv)**
+
+- **File format:** CSV.
+- **Contents:** Campaign information, including campaign names, types, objectives and dates.
+- **How to access:** View the file directly on GitHub or download it and open it in Microsoft Excel, Google Sheets or Power BI.
+- **Purpose:** Supports analysis of campaign activity and performance across different email marketing campaigns.
+
+#### 13.4.2 Customers.csv
+
+**[View or download customers.csv](https://github.com/patrickmidwinter8/Freelance-Example-Email-Marketing-Analysis---SQL-SQLite-Power-BI/blob/main/customers.csv)**
+
+- **File format:** CSV.
+- **Contents:** Customer information, including customer segments, age groups, countries and preferred travel destinations.
+- **How to access:** View the file directly on GitHub or download it and open it in Microsoft Excel, Google Sheets or Power BI.
+- **Purpose:** Supports customer segmentation and audience analysis, helping explore differences between customer groups.
+
+#### 13.4.3 Email_Events.csv
+
+**[View or download email_events.csv](https://github.com/patrickmidwinter8/Freelance-Example-Email-Marketing-Analysis---SQL-SQLite-Power-BI/blob/main/email_events.csv)**
+
+- **File format:** CSV.
+- **Contents:** Email marketing activity, including sends, deliveries, opens, clicks, conversions, unsubscribes and booking values.
+- **How to access:** View the file directly on GitHub or download it and open it in Microsoft Excel, Google Sheets or Power BI.
+- **Purpose:** Supports analysis of email engagement, campaign conversions and revenue generated through email marketing activity.
+
+### 13.5 Database Structure and Relationships
+
+The SQLite database is organised into three related tables:
+
+| Table | Description |
+|---|---|
+| Campaigns | Stores email campaign information. |
+| Customers | Stores customer and segmentation information. |
+| Email Events | Stores email activity and engagement events. |
+
+Together, these tables provide a structured dataset for analysing the relationship between customers, marketing campaigns and email activity.
+
+The relational database was used as the foundation for the SQL analysis and subsequent reporting in Power BI.
+
+### 13.6 Software and Tools Used
+
+The following tools were used to create, manage and analyse the project data:
+
+- **SQLite:** Relational database engine used to store the project data.
+- **DB Browser for SQLite:** Used to create, manage and explore the SQLite database.
+- **SQL:** Used to query and analyse the database.
+- **Microsoft Excel:** Used to view and work with CSV data.
+- **Microsoft Power BI:** Used to import, analyse and visualise the data through interactive reports.
+
+### 13.7 Data and Privacy Notice
+
+Travel Business X is a pseudonym used for this portfolio project. The dataset is illustrative and was created for demonstration and analytical purposes.
+
+All customer records, campaign activity, email engagement, bookings and revenue figures are simulated. They do not represent real customers, actual bookings or the commercial performance of a real travel business.

@@ -1,4 +1,4 @@
-# Travel Business X | Email Marketing & Customer Analytics
+# Real Life Case Study 1 | Travel Business X | Email Marketing & Customer Analytics
 
 > **Privacy & Data Notice:** The business name used throughout this project, Travel Business X, is a pseudonym and is not the actual company name. The original company name has been replaced for privacy reasons. This is an independent portfolio project using a constructed, illustrative dataset. All customer records, campaign activity, bookings and revenue figures are simulated and do not represent actual commercial results.
 

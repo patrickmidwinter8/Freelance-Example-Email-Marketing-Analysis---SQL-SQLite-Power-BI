@@ -1,0 +1,606 @@
+customer_id,customer_segment,age_group,country,preferred_destination
+4,Frequent Travellers,45-54,United Kingdom,Croatia
+6,Previous Travellers,25-34,France,Iceland
+7,Previous Travellers,25-34,United Kingdom,Iceland
+9,Previous Travellers,35-44,United Kingdom,Italy
+10,New Subscribers,35-44,United Kingdom,Iceland
+11,Previous Travellers,25-34,United Kingdom,Greece
+13,New Subscribers,35-44,Ireland,Italy
+14,Inactive Subscribers,18-24,Ireland,Spain
+16,Previous Travellers,25-34,United Kingdom,Italy
+17,Previous Travellers,45-54,Germany,Spain
+18,Previous Travellers,45-54,France,Greece
+20,Frequent Travellers,55+,Ireland,Spain
+21,Inactive Subscribers,35-44,United Kingdom,Spain
+22,Inactive Subscribers,35-44,United Kingdom,Spain
+24,Frequent Travellers,35-44,United Kingdom,Italy
+25,Previous Travellers,35-44,United Kingdom,Portugal
+26,Previous Travellers,55+,France,Spain
+27,New Subscribers,35-44,United Kingdom,Croatia
+28,Frequent Travellers,35-44,Germany,Spain
+29,Inactive Subscribers,18-24,United Kingdom,Greece
+30,Previous Travellers,55+,Germany,Spain
+36,New Subscribers,25-34,France,Croatia
+38,Previous Travellers,25-34,Germany,France
+39,Previous Travellers,45-54,France,Croatia
+42,New Subscribers,18-24,United Kingdom,Spain
+43,New Subscribers,25-34,United Kingdom,Greece
+44,Inactive Subscribers,18-24,Germany,Italy
+45,Previous Travellers,45-54,France,Croatia
+46,New Subscribers,18-24,United Kingdom,Italy
+47,Frequent Travellers,55+,United Kingdom,Spain
+48,Inactive Subscribers,18-24,Germany,Iceland
+50,New Subscribers,45-54,Ireland,Croatia
+51,Previous Travellers,35-44,France,Portugal
+52,Previous Travellers,35-44,France,Spain
+53,Frequent Travellers,25-34,Ireland,Spain
+54,Previous Travellers,45-54,Germany,Italy
+55,New Subscribers,35-44,France,Italy
+56,Previous Travellers,45-54,Ireland,Iceland
+60,New Subscribers,35-44,United Kingdom,Spain
+61,Previous Travellers,45-54,Ireland,Iceland
+62,Inactive Subscribers,55+,Ireland,Spain
+63,Frequent Travellers,35-44,Ireland,Croatia
+64,Previous Travellers,25-34,Ireland,Italy
+65,Frequent Travellers,18-24,Ireland,Greece
+67,Previous Travellers,35-44,Ireland,Spain
+68,Inactive Subscribers,55+,Ireland,Iceland
+69,Inactive Subscribers,18-24,Ireland,Iceland
+71,New Subscribers,35-44,United Kingdom,Turkey
+72,Inactive Subscribers,25-34,United Kingdom,Iceland
+73,New Subscribers,18-24,Ireland,Spain
+74,Frequent Travellers,35-44,Germany,Spain
+75,Previous Travellers,25-34,France,Portugal
+76,New Subscribers,25-34,United Kingdom,Italy
+77,Frequent Travellers,25-34,United Kingdom,Spain
+78,New Subscribers,55+,Ireland,Croatia
+79,Previous Travellers,25-34,Germany,Spain
+80,Inactive Subscribers,25-34,France,Croatia
+84,Previous Travellers,35-44,Germany,France
+85,Previous Travellers,55+,United Kingdom,Italy
+88,Frequent Travellers,35-44,United Kingdom,Croatia
+90,Frequent Travellers,45-54,United Kingdom,Croatia
+91,Inactive Subscribers,55+,Ireland,Croatia
+92,Frequent Travellers,55+,Germany,Turkey
+93,Previous Travellers,25-34,United Kingdom,Italy
+94,Frequent Travellers,25-34,Germany,Italy
+95,Previous Travellers,25-34,France,Iceland
+96,New Subscribers,25-34,Ireland,Portugal
+97,New Subscribers,35-44,Ireland,Spain
+98,Inactive Subscribers,25-34,United Kingdom,Spain
+99,Inactive Subscribers,25-34,United Kingdom,Spain
+100,Previous Travellers,35-44,Ireland,Croatia
+101,Inactive Subscribers,18-24,United Kingdom,Croatia
+104,Previous Travellers,25-34,Germany,Croatia
+105,Previous Travellers,55+,Germany,Spain
+106,Previous Travellers,35-44,United Kingdom,Iceland
+107,New Subscribers,35-44,United Kingdom,Italy
+108,New Subscribers,25-34,Germany,Turkey
+109,New Subscribers,18-24,United Kingdom,Croatia
+111,Previous Travellers,55+,United Kingdom,Iceland
+112,Frequent Travellers,25-34,Ireland,Croatia
+113,Frequent Travellers,35-44,Ireland,Iceland
+115,Previous Travellers,45-54,Germany,Greece
+116,Frequent Travellers,18-24,France,Croatia
+117,New Subscribers,45-54,Ireland,Iceland
+120,New Subscribers,55+,United Kingdom,Portugal
+122,Previous Travellers,55+,Germany,Greece
+124,Previous Travellers,35-44,Ireland,Croatia
+125,New Subscribers,18-24,United Kingdom,France
+126,Previous Travellers,25-34,Germany,Spain
+127,Inactive Subscribers,25-34,United Kingdom,Greece
+130,Inactive Subscribers,35-44,United Kingdom,Portugal
+133,Previous Travellers,25-34,United Kingdom,Iceland
+135,New Subscribers,25-34,Ireland,Greece
+138,Previous Travellers,18-24,United Kingdom,France
+141,Inactive Subscribers,55+,United Kingdom,Spain
+142,Previous Travellers,35-44,Ireland,Italy
+143,Frequent Travellers,45-54,Germany,Portugal
+146,Previous Travellers,25-34,France,Italy
+147,New Subscribers,25-34,United Kingdom,Italy
+148,New Subscribers,45-54,Germany,Italy
+149,Previous Travellers,45-54,Ireland,Spain
+152,Previous Travellers,45-54,United Kingdom,Portugal
+153,Previous Travellers,45-54,Ireland,Portugal
+154,Inactive Subscribers,35-44,Ireland,Spain
+156,Frequent Travellers,25-34,Ireland,Iceland
+163,Frequent Travellers,35-44,France,Greece
+164,Inactive Subscribers,45-54,Germany,Portugal
+166,Frequent Travellers,55+,France,Greece
+167,Frequent Travellers,45-54,United Kingdom,Italy
+169,New Subscribers,55+,Ireland,Spain
+170,New Subscribers,25-34,United Kingdom,Greece
+173,Previous Travellers,45-54,Ireland,Spain
+175,Inactive Subscribers,35-44,Germany,Italy
+176,Frequent Travellers,18-24,France,Croatia
+177,New Subscribers,35-44,Germany,Portugal
+178,Frequent Travellers,45-54,United Kingdom,Portugal
+179,Previous Travellers,35-44,Ireland,Croatia
+180,Previous Travellers,55+,Ireland,Spain
+181,Inactive Subscribers,35-44,Germany,Iceland
+182,New Subscribers,25-34,United Kingdom,Spain
+184,New Subscribers,25-34,Ireland,Greece
+186,Frequent Travellers,18-24,United Kingdom,Portugal
+187,Frequent Travellers,35-44,Ireland,Italy
+188,New Subscribers,18-24,Ireland,Iceland
+190,New Subscribers,55+,United Kingdom,Spain
+193,Previous Travellers,25-34,Germany,Turkey
+194,Previous Travellers,35-44,United Kingdom,Iceland
+196,Inactive Subscribers,18-24,United Kingdom,France
+200,New Subscribers,25-34,Germany,Italy
+201,Frequent Travellers,55+,Ireland,Iceland
+202,Previous Travellers,25-34,Ireland,Croatia
+205,New Subscribers,45-54,United Kingdom,Spain
+206,New Subscribers,25-34,Germany,Iceland
+209,Previous Travellers,45-54,United Kingdom,Croatia
+210,Frequent Travellers,55+,Ireland,Croatia
+214,Previous Travellers,35-44,Germany,Greece
+215,Previous Travellers,25-34,United Kingdom,Croatia
+217,Previous Travellers,25-34,Ireland,Greece
+218,Previous Travellers,35-44,Ireland,Croatia
+222,Frequent Travellers,35-44,United Kingdom,Croatia
+223,Previous Travellers,18-24,Ireland,France
+224,Previous Travellers,35-44,United Kingdom,Croatia
+227,Inactive Subscribers,25-34,United Kingdom,Greece
+228,New Subscribers,18-24,United Kingdom,Italy
+230,New Subscribers,55+,Ireland,Portugal
+231,New Subscribers,25-34,France,Portugal
+232,Inactive Subscribers,25-34,Germany,Iceland
+233,Previous Travellers,35-44,Ireland,Portugal
+234,Previous Travellers,18-24,Germany,Iceland
+235,Frequent Travellers,25-34,Ireland,Spain
+236,Previous Travellers,25-34,United Kingdom,Italy
+237,New Subscribers,18-24,France,Greece
+239,Frequent Travellers,25-34,France,France
+242,Frequent Travellers,18-24,United Kingdom,France
+243,Previous Travellers,45-54,United Kingdom,Spain
+244,Previous Travellers,25-34,United Kingdom,Italy
+245,Frequent Travellers,18-24,France,Iceland
+246,Previous Travellers,55+,Germany,Turkey
+248,Inactive Subscribers,45-54,United Kingdom,Greece
+249,New Subscribers,18-24,United Kingdom,Italy
+250,New Subscribers,55+,United Kingdom,Portugal
+252,Previous Travellers,25-34,Germany,Italy
+253,Previous Travellers,45-54,France,Italy
+255,New Subscribers,18-24,Ireland,Iceland
+256,Frequent Travellers,25-34,United Kingdom,Croatia
+257,Previous Travellers,45-54,France,Iceland
+264,New Subscribers,25-34,United Kingdom,Croatia
+265,Inactive Subscribers,35-44,Germany,Spain
+266,Frequent Travellers,35-44,France,Portugal
+267,Frequent Travellers,25-34,France,Spain
+268,New Subscribers,18-24,United Kingdom,Greece
+269,New Subscribers,45-54,Ireland,Italy
+271,New Subscribers,25-34,France,Iceland
+274,Frequent Travellers,25-34,Ireland,Greece
+276,Previous Travellers,35-44,Germany,Portugal
+277,New Subscribers,25-34,United Kingdom,Greece
+279,Inactive Subscribers,35-44,Ireland,Turkey
+281,Frequent Travellers,35-44,United Kingdom,Iceland
+282,Previous Travellers,25-34,United Kingdom,Italy
+284,Previous Travellers,35-44,Ireland,Iceland
+286,Previous Travellers,18-24,Ireland,Spain
+288,Frequent Travellers,35-44,United Kingdom,Portugal
+289,Inactive Subscribers,45-54,United Kingdom,Croatia
+290,Previous Travellers,35-44,United Kingdom,Iceland
+292,New Subscribers,25-34,United Kingdom,Italy
+294,Frequent Travellers,35-44,United Kingdom,Italy
+295,New Subscribers,18-24,Ireland,Iceland
+297,Frequent Travellers,35-44,United Kingdom,France
+300,Previous Travellers,25-34,United Kingdom,Spain
+303,Frequent Travellers,18-24,Ireland,Italy
+304,Previous Travellers,35-44,United Kingdom,Italy
+305,Frequent Travellers,45-54,United Kingdom,Iceland
+306,Inactive Subscribers,35-44,United Kingdom,Croatia
+309,Previous Travellers,25-34,Germany,Italy
+313,Previous Travellers,55+,Germany,Iceland
+315,Frequent Travellers,25-34,Ireland,Turkey
+317,Frequent Travellers,45-54,United Kingdom,Portugal
+319,Previous Travellers,45-54,Ireland,Spain
+320,Previous Travellers,25-34,Ireland,Italy
+321,Previous Travellers,25-34,Germany,Spain
+322,Inactive Subscribers,35-44,Germany,Iceland
+323,Frequent Travellers,45-54,Germany,Italy
+324,Previous Travellers,25-34,Ireland,Croatia
+325,New Subscribers,45-54,Germany,Iceland
+327,Previous Travellers,45-54,France,France
+329,Frequent Travellers,25-34,United Kingdom,Spain
+330,Previous Travellers,35-44,Germany,Italy
+331,Frequent Travellers,25-34,Germany,Greece
+332,Previous Travellers,45-54,United Kingdom,Spain
+333,Previous Travellers,45-54,Germany,Greece
+334,Frequent Travellers,45-54,Germany,Iceland
+338,Inactive Subscribers,25-34,United Kingdom,Croatia
+339,Inactive Subscribers,35-44,France,Croatia
+341,Previous Travellers,35-44,United Kingdom,Croatia
+344,New Subscribers,55+,United Kingdom,Iceland
+345,Frequent Travellers,45-54,France,Iceland
+349,New Subscribers,35-44,France,Spain
+351,Previous Travellers,45-54,United Kingdom,Croatia
+352,New Subscribers,45-54,Ireland,Iceland
+353,Frequent Travellers,35-44,Germany,Spain
+355,Previous Travellers,35-44,France,Spain
+356,Previous Travellers,25-34,United Kingdom,Spain
+357,Frequent Travellers,25-34,United Kingdom,Croatia
+358,Previous Travellers,55+,Germany,France
+359,New Subscribers,55+,Ireland,Spain
+360,Frequent Travellers,35-44,Ireland,Greece
+364,New Subscribers,45-54,Ireland,Croatia
+367,Previous Travellers,25-34,United Kingdom,Iceland
+369,Inactive Subscribers,45-54,United Kingdom,Italy
+370,New Subscribers,35-44,Germany,Greece
+371,Inactive Subscribers,35-44,France,Italy
+372,Inactive Subscribers,35-44,Ireland,Iceland
+374,Frequent Travellers,35-44,United Kingdom,Portugal
+377,New Subscribers,55+,Germany,Spain
+379,Frequent Travellers,55+,Ireland,Spain
+380,New Subscribers,18-24,Ireland,Spain
+381,New Subscribers,45-54,United Kingdom,Greece
+382,Previous Travellers,25-34,Germany,Iceland
+383,Inactive Subscribers,35-44,United Kingdom,Spain
+385,Previous Travellers,35-44,France,Iceland
+387,New Subscribers,18-24,Ireland,Iceland
+388,Previous Travellers,35-44,France,Iceland
+389,Previous Travellers,45-54,United Kingdom,Iceland
+390,New Subscribers,35-44,United Kingdom,Portugal
+392,Inactive Subscribers,18-24,Ireland,Italy
+393,Previous Travellers,25-34,Ireland,Croatia
+394,Frequent Travellers,18-24,United Kingdom,Spain
+396,Previous Travellers,25-34,Ireland,Turkey
+397,New Subscribers,18-24,United Kingdom,Spain
+399,Previous Travellers,25-34,France,Spain
+400,Previous Travellers,45-54,Germany,Italy
+401,Previous Travellers,25-34,Germany,Iceland
+402,Previous Travellers,55+,Germany,Italy
+404,Previous Travellers,25-34,France,Greece
+405,Frequent Travellers,45-54,Germany,Portugal
+406,Inactive Subscribers,35-44,United Kingdom,Italy
+407,Previous Travellers,25-34,United Kingdom,Greece
+408,Previous Travellers,35-44,Germany,Italy
+409,Inactive Subscribers,35-44,Ireland,Croatia
+410,New Subscribers,35-44,France,Spain
+411,New Subscribers,25-34,France,Spain
+412,New Subscribers,35-44,United Kingdom,Iceland
+413,New Subscribers,35-44,Germany,Italy
+414,Previous Travellers,35-44,United Kingdom,Turkey
+419,Previous Travellers,25-34,Germany,Turkey
+420,Previous Travellers,35-44,United Kingdom,Croatia
+421,Previous Travellers,45-54,United Kingdom,Italy
+422,New Subscribers,45-54,United Kingdom,Spain
+425,Inactive Subscribers,45-54,Germany,Italy
+426,New Subscribers,35-44,Germany,Croatia
+429,Previous Travellers,45-54,Ireland,Iceland
+430,New Subscribers,35-44,United Kingdom,Greece
+431,Inactive Subscribers,25-34,Ireland,Spain
+432,Previous Travellers,35-44,United Kingdom,Croatia
+434,New Subscribers,45-54,Ireland,Greece
+437,Previous Travellers,55+,Germany,Italy
+438,Frequent Travellers,45-54,Germany,Greece
+439,Previous Travellers,55+,United Kingdom,Spain
+440,New Subscribers,35-44,United Kingdom,Iceland
+443,New Subscribers,45-54,United Kingdom,Greece
+445,Previous Travellers,25-34,United Kingdom,Iceland
+446,Previous Travellers,35-44,France,Croatia
+447,Previous Travellers,35-44,United Kingdom,Italy
+450,Inactive Subscribers,45-54,United Kingdom,Croatia
+451,New Subscribers,35-44,United Kingdom,Spain
+453,New Subscribers,35-44,Ireland,Turkey
+454,New Subscribers,55+,United Kingdom,Croatia
+455,New Subscribers,45-54,Germany,Iceland
+457,Previous Travellers,35-44,United Kingdom,Italy
+458,New Subscribers,35-44,Ireland,France
+459,Previous Travellers,45-54,Germany,Italy
+460,Frequent Travellers,25-34,France,Italy
+461,Frequent Travellers,45-54,Germany,Spain
+462,Frequent Travellers,35-44,United Kingdom,France
+467,Inactive Subscribers,35-44,Ireland,Portugal
+468,New Subscribers,55+,Germany,Italy
+469,Previous Travellers,35-44,United Kingdom,Spain
+473,Previous Travellers,35-44,Ireland,Croatia
+474,Frequent Travellers,25-34,Germany,Iceland
+475,Previous Travellers,18-24,United Kingdom,Italy
+476,New Subscribers,35-44,Germany,Spain
+478,Inactive Subscribers,55+,France,Italy
+481,Previous Travellers,25-34,United Kingdom,Spain
+483,Inactive Subscribers,35-44,United Kingdom,Croatia
+484,New Subscribers,35-44,France,Italy
+486,Previous Travellers,35-44,Ireland,Italy
+490,New Subscribers,35-44,Germany,Portugal
+492,Previous Travellers,35-44,United Kingdom,Croatia
+495,Previous Travellers,25-34,Germany,Spain
+496,Frequent Travellers,25-34,Ireland,Italy
+497,Previous Travellers,55+,United Kingdom,Italy
+498,Previous Travellers,25-34,Ireland,Italy
+500,Frequent Travellers,35-44,United Kingdom,Iceland
+502,Previous Travellers,35-44,Ireland,Croatia
+504,Frequent Travellers,35-44,France,Croatia
+507,Previous Travellers,25-34,France,Spain
+508,Previous Travellers,55+,Germany,Portugal
+509,Previous Travellers,25-34,United Kingdom,Spain
+510,Inactive Subscribers,35-44,United Kingdom,Italy
+511,New Subscribers,35-44,France,Italy
+512,Frequent Travellers,45-54,United Kingdom,Italy
+513,Previous Travellers,18-24,France,Italy
+514,New Subscribers,25-34,United Kingdom,Italy
+519,Previous Travellers,18-24,United Kingdom,Croatia
+520,Previous Travellers,35-44,Germany,Spain
+522,Inactive Subscribers,18-24,Ireland,Spain
+523,New Subscribers,18-24,United Kingdom,Spain
+524,New Subscribers,18-24,France,Spain
+525,Previous Travellers,35-44,France,Spain
+526,New Subscribers,55+,United Kingdom,Portugal
+527,New Subscribers,35-44,Ireland,Croatia
+529,Frequent Travellers,35-44,Ireland,Croatia
+530,Previous Travellers,25-34,United Kingdom,Spain
+531,Previous Travellers,25-34,Germany,Greece
+534,Inactive Subscribers,18-24,France,Iceland
+536,New Subscribers,35-44,United Kingdom,Portugal
+538,New Subscribers,25-34,Ireland,Spain
+539,Previous Travellers,35-44,Ireland,Croatia
+540,New Subscribers,35-44,Ireland,Iceland
+544,New Subscribers,35-44,Germany,Spain
+547,Previous Travellers,35-44,United Kingdom,Iceland
+548,Previous Travellers,35-44,Ireland,Spain
+553,Previous Travellers,35-44,Germany,Greece
+555,Frequent Travellers,55+,United Kingdom,Portugal
+556,New Subscribers,35-44,Germany,Turkey
+559,New Subscribers,18-24,Ireland,Spain
+560,Inactive Subscribers,35-44,United Kingdom,Spain
+562,Previous Travellers,55+,Ireland,Italy
+564,Previous Travellers,18-24,United Kingdom,Croatia
+565,New Subscribers,55+,France,Italy
+566,New Subscribers,25-34,United Kingdom,Croatia
+567,Previous Travellers,45-54,United Kingdom,Greece
+571,Previous Travellers,35-44,France,France
+575,Frequent Travellers,35-44,Germany,Iceland
+576,Frequent Travellers,25-34,United Kingdom,Spain
+578,New Subscribers,45-54,Ireland,Croatia
+579,Previous Travellers,35-44,United Kingdom,Italy
+581,Frequent Travellers,25-34,Ireland,Turkey
+585,New Subscribers,25-34,Germany,Spain
+587,Inactive Subscribers,25-34,United Kingdom,Iceland
+588,Previous Travellers,18-24,Germany,Turkey
+589,New Subscribers,55+,United Kingdom,Croatia
+597,Inactive Subscribers,35-44,United Kingdom,Turkey
+598,Previous Travellers,18-24,Ireland,Spain
+599,Inactive Subscribers,45-54,Ireland,Italy
+600,New Subscribers,35-44,United Kingdom,Spain
+601,Inactive Subscribers,18-24,Ireland,Greece
+602,Frequent Travellers,35-44,Ireland,Iceland
+607,Previous Travellers,35-44,United Kingdom,Spain
+609,Previous Travellers,25-34,Germany,Spain
+610,Inactive Subscribers,25-34,Germany,Croatia
+611,Previous Travellers,55+,Ireland,Portugal
+613,Previous Travellers,25-34,United Kingdom,Iceland
+616,Previous Travellers,45-54,Ireland,Italy
+617,Previous Travellers,35-44,United Kingdom,Spain
+618,New Subscribers,35-44,Germany,Italy
+619,Inactive Subscribers,35-44,Ireland,Croatia
+621,New Subscribers,35-44,Ireland,Iceland
+624,Frequent Travellers,18-24,Ireland,Turkey
+626,Previous Travellers,55+,Germany,Croatia
+627,New Subscribers,55+,United Kingdom,Greece
+629,Frequent Travellers,25-34,Ireland,Portugal
+630,Previous Travellers,18-24,Ireland,Croatia
+632,Frequent Travellers,45-54,Ireland,Spain
+633,New Subscribers,45-54,United Kingdom,Spain
+636,Previous Travellers,18-24,Ireland,Croatia
+637,Previous Travellers,35-44,Ireland,Italy
+638,Previous Travellers,55+,France,Portugal
+639,Previous Travellers,45-54,Germany,Spain
+640,New Subscribers,45-54,Ireland,Iceland
+642,New Subscribers,35-44,United Kingdom,Iceland
+643,Previous Travellers,35-44,United Kingdom,Turkey
+646,New Subscribers,25-34,Germany,Croatia
+647,Frequent Travellers,55+,France,Greece
+651,Previous Travellers,35-44,United Kingdom,Croatia
+652,Inactive Subscribers,25-34,United Kingdom,Greece
+653,Inactive Subscribers,35-44,Ireland,Croatia
+654,Previous Travellers,35-44,United Kingdom,Italy
+655,Frequent Travellers,45-54,Germany,Italy
+656,Frequent Travellers,35-44,France,Italy
+657,New Subscribers,35-44,Ireland,France
+658,Inactive Subscribers,45-54,United Kingdom,Croatia
+660,Inactive Subscribers,35-44,United Kingdom,Italy
+661,Inactive Subscribers,25-34,United Kingdom,Croatia
+662,New Subscribers,35-44,France,Portugal
+663,Previous Travellers,35-44,Germany,Italy
+664,Frequent Travellers,55+,Ireland,Spain
+667,Frequent Travellers,25-34,Germany,Turkey
+668,Inactive Subscribers,55+,France,Portugal
+669,New Subscribers,35-44,Germany,Spain
+671,Previous Travellers,35-44,United Kingdom,Turkey
+672,New Subscribers,55+,Germany,Iceland
+673,Inactive Subscribers,18-24,Germany,France
+674,Previous Travellers,25-34,United Kingdom,Italy
+676,Previous Travellers,18-24,United Kingdom,Greece
+677,Previous Travellers,35-44,France,Italy
+678,Previous Travellers,25-34,United Kingdom,Spain
+681,New Subscribers,45-54,France,Croatia
+684,New Subscribers,55+,France,Italy
+688,New Subscribers,55+,Ireland,Italy
+690,Previous Travellers,35-44,Germany,Greece
+691,New Subscribers,55+,United Kingdom,Iceland
+695,New Subscribers,45-54,United Kingdom,Italy
+697,New Subscribers,18-24,United Kingdom,Croatia
+698,Inactive Subscribers,35-44,Ireland,Italy
+700,Previous Travellers,45-54,Ireland,Spain
+701,Previous Travellers,55+,United Kingdom,Spain
+702,Frequent Travellers,45-54,Ireland,Greece
+703,New Subscribers,35-44,United Kingdom,Greece
+705,Inactive Subscribers,45-54,France,Italy
+706,Previous Travellers,25-34,Germany,Croatia
+708,Previous Travellers,25-34,United Kingdom,Croatia
+709,Previous Travellers,35-44,France,Spain
+710,Inactive Subscribers,25-34,Ireland,Turkey
+711,Frequent Travellers,18-24,Germany,Greece
+714,New Subscribers,55+,Germany,Spain
+716,Frequent Travellers,25-34,United Kingdom,Italy
+718,Frequent Travellers,45-54,United Kingdom,Croatia
+719,New Subscribers,35-44,Ireland,Italy
+725,Previous Travellers,45-54,United Kingdom,Portugal
+731,New Subscribers,55+,Ireland,Turkey
+732,Previous Travellers,25-34,Ireland,Spain
+733,New Subscribers,55+,Germany,Croatia
+735,Inactive Subscribers,25-34,Germany,France
+736,Frequent Travellers,35-44,France,Portugal
+737,New Subscribers,35-44,United Kingdom,Portugal
+738,New Subscribers,25-34,United Kingdom,Spain
+739,Inactive Subscribers,25-34,United Kingdom,Italy
+742,Frequent Travellers,35-44,Germany,Iceland
+745,Previous Travellers,45-54,United Kingdom,Greece
+749,Previous Travellers,35-44,Germany,Spain
+750,Previous Travellers,35-44,France,Croatia
+753,Previous Travellers,35-44,Ireland,Italy
+754,Previous Travellers,25-34,United Kingdom,Italy
+756,Frequent Travellers,45-54,France,Italy
+757,Previous Travellers,55+,Germany,Greece
+758,Inactive Subscribers,25-34,Ireland,Croatia
+759,Previous Travellers,35-44,United Kingdom,Croatia
+760,New Subscribers,35-44,France,Iceland
+761,Previous Travellers,25-34,Ireland,Iceland
+762,Previous Travellers,45-54,United Kingdom,Spain
+764,Inactive Subscribers,35-44,Germany,Turkey
+765,Frequent Travellers,35-44,United Kingdom,Italy
+766,Inactive Subscribers,35-44,France,Turkey
+768,Previous Travellers,35-44,United Kingdom,Spain
+769,Inactive Subscribers,55+,Ireland,Spain
+770,New Subscribers,25-34,Germany,Spain
+771,Previous Travellers,45-54,United Kingdom,Italy
+773,Frequent Travellers,25-34,United Kingdom,France
+775,Previous Travellers,45-54,Germany,Portugal
+776,Frequent Travellers,45-54,Ireland,Turkey
+777,New Subscribers,55+,United Kingdom,France
+778,New Subscribers,35-44,Germany,Italy
+779,New Subscribers,25-34,France,Iceland
+781,New Subscribers,45-54,France,Greece
+782,New Subscribers,55+,United Kingdom,Spain
+783,Inactive Subscribers,25-34,Ireland,Croatia
+785,Previous Travellers,35-44,Germany,Spain
+786,Previous Travellers,25-34,United Kingdom,Croatia
+787,Frequent Travellers,45-54,United Kingdom,Spain
+791,Inactive Subscribers,35-44,Ireland,Greece
+792,Frequent Travellers,35-44,Germany,Croatia
+794,Previous Travellers,25-34,France,Spain
+795,New Subscribers,25-34,Germany,Italy
+798,Inactive Subscribers,25-34,Ireland,Spain
+799,New Subscribers,45-54,United Kingdom,Italy
+800,Frequent Travellers,55+,Germany,Spain
+801,Inactive Subscribers,18-24,United Kingdom,Greece
+802,Frequent Travellers,35-44,United Kingdom,Italy
+804,Previous Travellers,35-44,Ireland,Italy
+806,Previous Travellers,35-44,Germany,Iceland
+807,Frequent Travellers,45-54,Ireland,Croatia
+808,Frequent Travellers,35-44,France,Croatia
+813,Previous Travellers,35-44,United Kingdom,Italy
+815,Previous Travellers,25-34,Ireland,Spain
+816,Frequent Travellers,55+,United Kingdom,Greece
+818,Previous Travellers,25-34,United Kingdom,France
+820,New Subscribers,55+,Ireland,Croatia
+821,Frequent Travellers,18-24,Germany,Italy
+822,New Subscribers,25-34,France,Italy
+823,New Subscribers,35-44,France,Spain
+825,New Subscribers,35-44,Germany,Italy
+826,Previous Travellers,45-54,Germany,France
+827,Frequent Travellers,18-24,United Kingdom,Croatia
+828,Previous Travellers,25-34,United Kingdom,Greece
+829,Previous Travellers,25-34,France,Spain
+830,Frequent Travellers,25-34,Ireland,Croatia
+831,Inactive Subscribers,25-34,United Kingdom,Greece
+832,New Subscribers,35-44,United Kingdom,Italy
+833,Previous Travellers,25-34,Ireland,Spain
+834,New Subscribers,18-24,Ireland,Croatia
+836,New Subscribers,35-44,Germany,Greece
+837,Previous Travellers,25-34,Ireland,Spain
+838,Frequent Travellers,18-24,Ireland,Iceland
+840,Inactive Subscribers,25-34,France,Spain
+841,Previous Travellers,55+,United Kingdom,Italy
+842,Previous Travellers,55+,United Kingdom,Croatia
+844,New Subscribers,18-24,Ireland,Spain
+845,New Subscribers,45-54,Germany,Iceland
+846,Frequent Travellers,18-24,Germany,Turkey
+848,Previous Travellers,25-34,United Kingdom,Iceland
+850,New Subscribers,35-44,United Kingdom,Italy
+852,New Subscribers,35-44,Ireland,Croatia
+853,Previous Travellers,25-34,Germany,Iceland
+854,Previous Travellers,45-54,United Kingdom,Italy
+856,Previous Travellers,45-54,Germany,Greece
+857,Frequent Travellers,35-44,United Kingdom,Croatia
+858,Previous Travellers,55+,United Kingdom,Italy
+859,Inactive Subscribers,35-44,United Kingdom,Portugal
+860,Frequent Travellers,55+,United Kingdom,Italy
+863,Frequent Travellers,45-54,United Kingdom,Italy
+866,Previous Travellers,35-44,United Kingdom,Iceland
+868,Previous Travellers,25-34,United Kingdom,Greece
+871,New Subscribers,35-44,United Kingdom,Spain
+874,Frequent Travellers,45-54,Ireland,Spain
+875,Frequent Travellers,18-24,United Kingdom,Croatia
+876,Frequent Travellers,55+,Ireland,Italy
+877,Previous Travellers,35-44,Ireland,Croatia
+878,Frequent Travellers,35-44,United Kingdom,Iceland
+881,Frequent Travellers,25-34,Ireland,Spain
+882,New Subscribers,45-54,Ireland,Portugal
+887,New Subscribers,45-54,Germany,Greece
+889,Inactive Subscribers,35-44,Ireland,Italy
+893,Previous Travellers,25-34,United Kingdom,Italy
+894,Previous Travellers,35-44,France,Spain
+896,Previous Travellers,18-24,Ireland,Spain
+898,Frequent Travellers,25-34,France,Greece
+899,New Subscribers,45-54,United Kingdom,Spain
+902,New Subscribers,18-24,Germany,Iceland
+903,Previous Travellers,35-44,United Kingdom,Italy
+904,New Subscribers,35-44,Ireland,Italy
+907,Frequent Travellers,25-34,United Kingdom,Croatia
+909,Inactive Subscribers,35-44,Ireland,Spain
+915,Previous Travellers,45-54,Ireland,Greece
+916,Previous Travellers,25-34,Germany,Spain
+918,New Subscribers,35-44,United Kingdom,Italy
+920,Previous Travellers,45-54,United Kingdom,Spain
+922,New Subscribers,45-54,Ireland,Greece
+923,Frequent Travellers,35-44,Ireland,Spain
+924,Inactive Subscribers,45-54,Ireland,Spain
+925,Frequent Travellers,35-44,Germany,Iceland
+927,Previous Travellers,18-24,France,Iceland
+928,Frequent Travellers,35-44,United Kingdom,Spain
+932,Inactive Subscribers,25-34,Ireland,Iceland
+933,Inactive Subscribers,18-24,Germany,Spain
+935,New Subscribers,45-54,United Kingdom,Turkey
+936,Previous Travellers,25-34,Germany,Portugal
+937,Frequent Travellers,45-54,Ireland,Portugal
+939,New Subscribers,45-54,France,Turkey
+941,Frequent Travellers,25-34,Germany,Spain
+942,Frequent Travellers,18-24,Ireland,Croatia
+943,Frequent Travellers,35-44,United Kingdom,Spain
+945,New Subscribers,25-34,Germany,Spain
+947,Inactive Subscribers,35-44,Ireland,Greece
+948,Frequent Travellers,55+,Ireland,Croatia
+950,Inactive Subscribers,35-44,United Kingdom,Iceland
+952,Frequent Travellers,18-24,Ireland,Turkey
+953,Previous Travellers,35-44,United Kingdom,France
+955,Previous Travellers,18-24,Germany,Spain
+962,New Subscribers,18-24,United Kingdom,France
+963,Previous Travellers,35-44,United Kingdom,Iceland
+964,Frequent Travellers,25-34,Ireland,Italy
+965,Inactive Subscribers,25-34,United Kingdom,Italy
+967,Frequent Travellers,35-44,United Kingdom,Iceland
+968,Inactive Subscribers,45-54,United Kingdom,Turkey
+971,Previous Travellers,18-24,Ireland,Greece
+974,Previous Travellers,35-44,United Kingdom,Croatia
+976,Previous Travellers,55+,France,Iceland
+977,New Subscribers,55+,United Kingdom,Croatia
+978,Previous Travellers,25-34,United Kingdom,Italy
+979,New Subscribers,18-24,Ireland,Spain
+980,Previous Travellers,45-54,United Kingdom,Croatia
+981,Previous Travellers,45-54,Germany,Turkey
+982,Frequent Travellers,45-54,France,Spain
+985,Previous Travellers,25-34,Ireland,Croatia
+986,Frequent Travellers,45-54,United Kingdom,Croatia
+987,New Subscribers,55+,Germany,Croatia
+988,Previous Travellers,35-44,Ireland,Iceland
+989,Frequent Travellers,45-54,Ireland,Spain
+990,Inactive Subscribers,25-34,United Kingdom,Croatia
+991,Inactive Subscribers,18-24,Ireland,Iceland
+992,New Subscribers,25-34,United Kingdom,Turkey
+993,New Subscribers,35-44,Germany,Greece
+996,Frequent Travellers,35-44,Germany,Italy
+1000,Previous Travellers,25-34,Germany,Spain
